@@ -55,7 +55,7 @@ Emojify starts with Windows and lives in the system tray. Prefer not to install?
 
 ### KDE Plasma 6
 
-It's tested on CachyOS and should work on any distribution with Plasma 6, like Fedora KDE, openSUSE, Kubuntu or KDE neon.
+It's tested on CachyOS and should work on any 64-bit (x86_64) distribution with Plasma 6, like Fedora KDE, openSUSE, Kubuntu or KDE neon.
 
 1. [Download the .tar.gz](https://github.com/Amariless/Emojify-releases/releases/download/v1.0.1/emojify-1.0.1-linux.tar.gz).
 2. Open a terminal where you downloaded it and run:
@@ -68,7 +68,7 @@ cd emojify-*-linux
 
 3. Press <kbd>Meta</kbd>+<kbd>.</kbd> and try it.
 
-The installer takes care of everything and only asks for your password if it needs to install something on your system. To uninstall, run `./uninstall.sh` from the same folder.
+Everything Emojify needs is included, so it doesn't install any packages on your system. It asks for your password once, only if your session can't use the keyboard devices yet. To uninstall, run `./uninstall.sh` from the same folder.
 
 Emojify tells you when there's a new version.
 
@@ -109,11 +109,11 @@ Found a bug, have an idea or just want to say something? Each button opens a sho
 
 **Windows: <kbd>Win</kbd>+<kbd>.</kbd> still opens the Windows emoji panel.** Emojify isn't running (start it from the Start menu), or the window you're in runs as administrator: Windows doesn't let regular apps read the keyboard of those windows.
 
-**Plasma: your chat loses the focus when Emojify opens.** Emojify can't read the keyboard. Run `sudo usermod -aG input $USER`, then log out and back in.
+**Plasma: your chat loses the focus when Emojify opens.** Emojify can't read the keyboard. Run `./install.sh` again and enter your password when it asks: it gives your session access.
 
 **The shortcut does nothing.** Run `emojify --setup` and check in *System Settings → Shortcuts → KWin* that "Emojify" has <kbd>Meta</kbd>+<kbd>.</kbd> and nothing else uses it.
 
-**It opens, but the emoji isn't pasted and you get a notification.** The service that sends the paste isn't running. Check `systemctl --user status ydotool.service` or run `./install.sh` again. Meanwhile, the emoji is copied and you can paste it with <kbd>Ctrl</kbd>+<kbd>V</kbd>.
+**It opens, but the emoji isn't pasted and you get a notification.** Emojify can't simulate the keyboard, or that window didn't accept the paste. If it happens everywhere, run `./install.sh` again. Meanwhile, the emoji is copied and you can paste it with <kbd>Ctrl</kbd>+<kbd>V</kbd>.
 
 **In one specific app it pastes late, or pastes what you had copied before.** Raise `paste_delay_ms` in the settings (to 80, for example). If it's a terminal Emojify doesn't recognize, add its window class to `terminals`.
 
@@ -135,7 +135,7 @@ While Emojify is open it works like an on-screen keyboard: your window keeps the
 
 **On Plasma Wayland** no app is allowed to type text into another window, so Emojify uses the clipboard without you noticing. It saves what you had copied, copies the emoji (without adding it to Klipper's history), sends <kbd>Ctrl</kbd>+<kbd>V</kbd> (or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> in terminals) and restores what you had. It takes about 5 milliseconds. If something fails, the emoji stays copied and you get a notification: it never fails silently.
 
-To do this it installs a small KWin script and a window rule, which you can see in System Settings. `emojify --unsetup` removes them and gives <kbd>Meta</kbd>+<kbd>.</kbd> back to Plasma's own picker. You can update the emoji list with `emojify --update`. Requires Python 3.11 or newer.
+To do this it installs a small KWin script and a window rule, which you can see in System Settings. `emojify --unsetup` removes them and gives <kbd>Meta</kbd>+<kbd>.</kbd> back to Plasma's own picker. You can update the emoji list with `emojify --update`.
 
 </details>
 
