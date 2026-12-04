@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Amariless/Emojify-releases/releases/download/v1.0.1/Emojify-1.0.1-windows-setup.exe"><img src="https://img.shields.io/badge/Windows_10_%2F_11-Download_installer-17161c?style=for-the-badge&labelColor=3b9eda" alt="Download for Windows"></a>
-  <a href="https://github.com/Amariless/Emojify-releases/releases/download/v1.0.1/emojify-1.0.1-linux.tar.gz"><img src="https://img.shields.io/badge/KDE_Plasma_6-Download_.tar.gz-17161c?style=for-the-badge&labelColor=3b9eda&logo=kde&logoColor=white" alt="Download for KDE Plasma 6"></a>
+  <a href="https://github.com/Amariless/Emojify-releases/releases/download/v1.1.0/Emojify-1.1.0-windows-setup.exe"><img src="https://img.shields.io/badge/Windows_10_%2F_11-Download_installer-17161c?style=for-the-badge&labelColor=3b9eda" alt="Download for Windows"></a>
+  <a href="https://github.com/Amariless/Emojify-releases/releases/download/v1.1.0/emojify-1.1.0-linux.tar.gz"><img src="https://img.shields.io/badge/KDE_Plasma_6-Download_.tar.gz-17161c?style=for-the-badge&labelColor=3b9eda&logo=kde&logoColor=white" alt="Download for KDE Plasma 6"></a>
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@ The emoji appears in the window you were using: WhatsApp Web, Discord, Telegram,
 
 ### Windows 10 / 11
 
-1. [Download the installer](https://github.com/Amariless/Emojify-releases/releases/download/v1.0.1/Emojify-1.0.1-windows-setup.exe) and run it. It installs just for you, no administrator rights needed.
+1. [Download the installer](https://github.com/Amariless/Emojify-releases/releases/download/v1.1.0/Emojify-1.1.0-windows-setup.exe) and run it. It installs just for you, no administrator rights needed.
 2. Press <kbd>Win</kbd>+<kbd>.</kbd> and try it. Emojify takes over that shortcut from the Windows emoji panel; you can pick another one in its settings.
 
 Emojify starts with Windows and lives in the system tray. Prefer not to install? There's also a portable `.zip` on the [releases page](https://github.com/Amariless/Emojify-releases/releases/latest). To uninstall, go to *Settings → Apps*.
@@ -57,7 +57,7 @@ Emojify starts with Windows and lives in the system tray. Prefer not to install?
 
 It's tested on CachyOS and should work on any 64-bit (x86_64) distribution with Plasma 6, like Fedora KDE, openSUSE, Kubuntu or KDE neon.
 
-1. [Download the .tar.gz](https://github.com/Amariless/Emojify-releases/releases/download/v1.0.1/emojify-1.0.1-linux.tar.gz).
+1. [Download the .tar.gz](https://github.com/Amariless/Emojify-releases/releases/download/v1.1.0/emojify-1.1.0-linux.tar.gz).
 2. Open a terminal where you downloaded it and run:
 
 ```bash
